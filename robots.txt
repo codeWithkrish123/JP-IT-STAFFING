@@ -1,0 +1,105 @@
+# JP IT Staffing - Robots.txt
+# https://jpitstaffing.com
+
+User-agent: *
+Allow: /
+
+# Prioritize important pages
+Allow: /about.php
+Allow: /services.php
+Allow: /jobs.php
+Allow: /industries.php
+Allow: /testimonials.php
+Allow: /contact.php
+Allow: /apply.php
+
+# Allow access to CSS, JS, and images
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/images/
+
+# Allow sitemap
+Allow: /sitemap.xml
+
+# Disallow admin panel from search engines
+Disallow: /admin/
+Disallow: /admin/login.php
+Disallow: /admin/dashboard.php
+Disallow: /admin/jobs.php
+Disallow: /admin/applications.php
+Disallow: /admin/contacts.php
+Disallow: /admin/testimonials.php
+Disallow: /admin/settings.php
+
+# Disallow system files and directories
+Disallow: /includes/
+Disallow: /uploads/
+Disallow: /.htaccess
+Disallow: /config.php
+Disallow: /composer.json
+Disallow: /composer.lock
+Disallow: /README.md
+Disallow: /package.json
+Disallow: /package-lock.json
+Disallow: /node_modules/
+Disallow: /vendor/
+
+# Disallow PHP files that shouldn't be indexed
+Disallow: /job-form.php
+Disallow: /job-view.php
+Disallow: /jobs-bulk.php
+Disallow: /application-view.php
+Disallow: /contact-view.php
+Disallow: /testimonial-form.php
+
+# Disallow error pages
+Disallow: /404.php
+Disallow: /500.php
+Disallow: /error.php
+
+# Crawl-delay (optional, be nice to servers)
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://jpitstaffing.com/sitemap.xml
+
+# Popular search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+# Block unwanted bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: SemrushBot-SA
+Disallow: /
+
+User-agent: BacklinkCrawler
+Disallow: /
+
+User-agent: ia_archiver
+Disallow: /
+
+User-agent: archive.org_bot
+Disallow: /

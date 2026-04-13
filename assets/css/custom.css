@@ -1,0 +1,38 @@
+/* Custom CSS for JP IT Staffing - Additional styles only */
+/* Note: Main styles are in style.css to avoid conflicts */
+
+/* Additional page-specific styles */
+.hero-section {
+    background: linear-gradient(135deg, var(--electric-blue) 0%, var(--sky-accent) 50%, var(--violet-accent) 100%);
+    background-size: 200% 200%;
+    animation: gradient-shift 8s ease infinite;
+    min-height: 500px;
+}
+
+.stats-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-left: 4px solid var(--electric-blue);
+    backdrop-filter: blur(10px);
+}
+
+.job-card {
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    transition: all 0.3s ease;
+}
+
+.job-card:hover {
+    border-color: var(--sky-accent);
+    box-shadow: 0 5px 15px rgba(56, 189, 248, 0.2);
+}
+
+.testimonial-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--sky-accent);
+}
